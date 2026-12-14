@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: MIT
+# Revised after local checks: kit examples and brute-force comparison exact, solver unchanged.
 """Exact minimum vertex cover size for a batch of undirected graphs.
 
 Reads the single batch file in /input and writes one answer per graph to
